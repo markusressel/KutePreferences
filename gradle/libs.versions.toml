@@ -21,7 +21,7 @@ kotlinCoroutinesAndroid = "1.11.0"
 ksp = "2.3.15"
 robolectric = "4.18.1"
 detekt = "2.0.0-alpha.7"
-roborazzi = "1.80.0"
+roborazzi = "1.81.0"
 androidxTestCore = "1.7.0"
 
 [libraries]
